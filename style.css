@@ -1,0 +1,95 @@
+:root {
+    --barca-blue: #004D98;
+    --barca-red: #A50044;
+    --barca-gold: #EDBB00;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    padding: 40px;
+    margin: 0;
+}
+
+#judul { 
+    color: var(--barca-blue); 
+    font-size: 40pt; 
+    margin: 0; 
+    text-shadow: 3px 3px var(--barca-gold); 
+}
+
+#sub-judul { 
+    color: var(--barca-red); 
+    letter-spacing: 3px; 
+    font-weight: bold; 
+    margin-bottom: 40px; 
+}
+
+/* Membuat tabel berjejer horizontal */
+.pos-table {
+    display: inline-table; 
+    width: 480px; 
+    margin: 20px; 
+    background: white;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    vertical-align: top;
+}
+
+/* Header Kategori */
+.category-header th {
+    background: linear-gradient(to right, var(--barca-blue), var(--barca-red));
+    color: white;
+    padding: 15px;
+    font-size: 16pt;
+    letter-spacing: 5px;
+}
+
+/* Foto Pemain - Full & Fokus Wajah */
+.player-img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    object-position: top;
+    border: 4px solid var(--barca-blue);
+    margin: 15px;
+    border-radius: 10px;
+}
+
+/* Info Container lebih padat */
+.info-container {
+    text-align: left;
+    padding: 10px;
+}
+
+#member { 
+    width: 110px; 
+    display: inline-block; 
+    font-size: 8pt; 
+    color: #888; 
+    font-weight: bold; 
+}
+
+#mnama { 
+    font-size: 18pt; 
+    font-weight: 900; 
+    color: var(--barca-red); 
+    margin-bottom: 5px;
+    border-bottom: 2px solid var(--barca-gold);
+}
+
+#mposisi, #msub, #mtgl { 
+    font-size: 10pt; 
+    color: #333; 
+    font-weight: 600; 
+    display: inline-block; 
+}
+
+/* Sisi kiri dengan aksen Blaugrana */
+td:first-child {
+    background-color: #f9f9f9;
+    width: 190px;
+    border-left: 10px solid var(--barca-gold);
+}
